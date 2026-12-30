@@ -14,4 +14,15 @@ Connect only a verified protected AV plug output to GP26 and its reference to bo
 The wave model is a mathematical simulation, not evidence of physical information transfer. Paid ZT-U1 firmware, premium modules, account data and server code are not included.
 
 ## License
-Before making the repository public, confirm ownership and third-party rights and choose a license. MIT is suggested, but not granted by this package. Until a license is selected, no additional reuse rights are granted.
+
+ZenTechno Explorer and AV Plug Lite are released under the MIT License.
+
+Copyright (c) 2026 Ai-Xtech GmbH.
+
+This license applies to the original source code and materials included in this repository.
+
+Proprietary ZenTechno products, including ELOPTICA Experience, ZenTechno Laboratory and ZT-U1 firmware, are not covered by this license.
+
+Third-party tools and dependencies remain subject to their respective licenses.
+
+See [LICENSE](LICENSE) for details.
